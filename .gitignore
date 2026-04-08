@@ -1,0 +1,23 @@
+# --- Maven ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build.log
+
+# --- Eclipse ---
+.settings/
+.project
+.classpath
+.factorypath
+.metadata/
+.recommenders/
+*.launch
+
+# --- OS / IDE logs ---
+*.log
+.DS_Store
+Thumbs.db
